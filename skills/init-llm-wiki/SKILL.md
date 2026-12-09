@@ -1,4 +1,5 @@
 ---
+name: init-llm-wiki
 description: Set up a new LLM-maintained knowledge wiki (Karpathy pattern, Open Knowledge Format) for a given topic — research, proposal, then build with commit, capture, ingest and lint skills
 argument-hint: <topic of the wiki, e.g. "Sourdough baking from books and YouTube videos">
 disable-model-invocation: true
