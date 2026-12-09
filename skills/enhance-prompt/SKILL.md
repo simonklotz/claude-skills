@@ -1,4 +1,5 @@
 ---
+name: enhance-prompt
 description: Sharpen a raw prompt into a precise work order for this session
 disable-model-invocation: true
 ---

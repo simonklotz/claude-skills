@@ -1,5 +1,7 @@
 ---
+name: init-claude
 description: Set up minimal Claude Code memory + guardrails in a fresh repo (instead of /init)
+disable-model-invocation: true
 ---
 
 # Task: set up minimal Claude Code memory and guardrails for this repo
